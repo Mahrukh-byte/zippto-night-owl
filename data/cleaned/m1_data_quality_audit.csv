@@ -1,0 +1,8 @@
+Issue,Rows_Affected,Action,Remaining_Rows
+Raw rows loaded,340249,Baseline input,340249
+Mixed UTC timestamps (legacy_pos),102224,Converted UTC -> IST (+5h30m) in place,340249
+Non-canonical city spellings/spaces,102359,TRIM + LOWER + canonical city map (in place),340249
+Duplicate order_id rows,3702,Dropped after timezone & city normalization,336547
+"Test orders (is_test=True, C_TEST_QA)",900,Removed test accounts (₹1 GMV),335647
+"Refunds as negative rows (-R, +6h lag)",10005,Stripped '-R' & joined onto parent delivered order,325642
+Cancelled orders,8661,Excluded from delivered KPIs,316981
