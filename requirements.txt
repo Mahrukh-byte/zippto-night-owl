@@ -1,10 +1,9 @@
-﻿pandas
+﻿streamlit
+pandas
 numpy
-scipy
-duckdb
 pyarrow
+duckdb
 plotly
+scipy
 statsmodels
-streamlit
-jupyter
 google-genai
